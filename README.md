@@ -20,4 +20,4 @@ The User Guide is in the DMG.
 
 ## Updates
 
-Install once. New versions download by themselves and are used the next time you restart Resolve or After Effects.
+Install once. When a new version is out, an **Update** button shows in the panel (or use Settings → Check for updates). Press it, then restart Resolve or After Effects.
