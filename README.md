@@ -4,7 +4,7 @@ Send clips from DaVinci Resolve Studio to After Effects and get the render back 
 
 ## Download
 
-**[Download the latest version for Mac](https://github.com/ArthurJamesBarker/RenderLink/releases/latest/download/ResolveAELink-1.1.0.dmg)** · [all releases](https://github.com/ArthurJamesBarker/RenderLink/releases)
+**[Download the latest version for Mac](https://github.com/ArthurJamesBarker/RenderLink/releases/latest/download/RenderLink.dmg)** · [all releases](https://github.com/ArthurJamesBarker/RenderLink/releases)
 
 Windows is coming later.
 
